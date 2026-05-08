@@ -1,0 +1,86 @@
+============================================================
+TIME SERIES ANALYSIS — HALLOWEEN
+============================================================
+ADF stat: -18.179, p-value: 0.0000 (stationary)
+Trend strength: 0.096
+Seasonal strength: 0.971  (>0.6 = strong seasonality)
+
+Peak-to-trough seasonal range: 1,036,841 views
+Trend at start (2015-07-01): 10,822
+Trend at end (2026-05-05): 4,727
+Trend change: -56.3% over 10.8 years
+
+Year-over-year Halloween peak vs non-peak baseline:
+      oct31_peak  median_other_day  ratio
+year                                     
+2015    700194.0              4765  147.0
+2016    695754.0              2585  269.0
+2017   1038528.0              2573  404.0
+2018    648932.0              2545  255.0
+2019    516428.0              2293  225.0
+2020    396266.0              2074  191.0
+2021    589953.0              2196  269.0
+2022    558327.0              2198  254.0
+2023    439669.0              2442  180.0
+2024    332697.0              2277  146.0
+2025    269293.0              1592  169.0
+2026         NaN              1212    NaN
+
+Top 10 Halloween anomaly dates (by residual magnitude):
+      date  views  residual
+2015-10-30 447740  296699.0
+2024-10-31 332697  121136.0
+2025-10-28  39929   89560.0
+2019-11-02  84982   83663.0
+2022-10-29 203710   71171.0
+2024-10-28  64276   66461.0
+2025-10-31 269293   58137.0
+2022-11-01 265501   53814.0
+2015-10-26 107935   51013.0
+2022-10-28 137412   50545.0
+
+============================================================
+TIME SERIES ANALYSIS — CLIMATE CHANGE
+============================================================
+ADF stat: -31.775, p-value: 0.0000 (stationary)
+Trend strength: 0.472
+Seasonal strength: 0.979
+
+Trend at 2015-07-01: 4,021
+Trend peak: 5,601 on 2021-12-14
+Trend at end: 1,975
+Peak-to-now decline: -64.7%
+
+Top 10 climate-change anomaly dates:
+      date  views  residual
+2017-08-13  21804   18522.0
+2023-04-23  28690   16800.0
+2019-09-24  15488   11096.0
+2016-04-15  10599    9702.0
+2021-11-01  14712    9633.0
+2019-09-25  13522    9202.0
+2019-09-26  11605    7917.0
+2019-09-20  11377    7860.0
+2021-11-02  12203    7491.0
+2020-04-23    730    7434.0
+
+Yearly mean daily views:
+date
+2015    3863.0
+2016    3321.0
+2017    3673.0
+2018    3755.0
+2019    4316.0
+2020    2144.0
+2021    5552.0
+2022    5115.0
+2023    4752.0
+2024    3148.0
+2025    2528.0
+2026    2085.0
+
+============================================================
+WRITING CHARTS
+============================================================
+Saved: /sessions/loving-optimistic-ramanujan/mnt/data analysis/eda_outputs/halloween_analysis.png
+Saved: /sessions/loving-optimistic-ramanujan/mnt/data analysis/eda_outputs/climate_change_analysis.png

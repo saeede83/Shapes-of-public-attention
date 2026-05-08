@@ -1,0 +1,91 @@
+Trimming after 2026-05-05 (last fully populated row)
+Shape: (3962, 3), range: 2015-07-01 to 2026-05-05
+
+=== 1. OVERVIEW ===
+Days: 3962, span: 3961 days
+Memory: 123.8 KB
+
+=== 2. NULLS ===
+halloween         0
+climate_change    0
+death_qe2         0
+dtype: int64
+
+=== 3. ZERO PROFILE (article didn't exist yet) ===
+halloween: 0 zero days; first non-zero: 2015-07-01
+climate_change: 0 zero days; first non-zero: 2015-07-01
+death_qe2: 3573 zero days; first non-zero: 2022-09-09
+
+=== 4. DESCRIPTIVE STATS ===
+       halloween  climate_change  death_qe2
+count     3962.0          3962.0     3962.0
+mean      9418.0          3776.0        0.0
+std      39436.0          7870.0        3.0
+min        976.0           254.0        0.0
+10%       1634.0          1839.0        0.0
+50%       2373.0          3444.0        0.0
+90%      15728.0          5436.0        0.0
+99%     134668.0          8064.0        6.0
+max    1038528.0        386926.0      125.0
+
+=== 5. SHAPE-SPECIFIC SIGNALS ===
+
+HALLOWEEN
+  Oct 31 mean: 562,367
+  Non-Oct-31 mean: 7,879
+  Oct 31 / other ratio: 71.4x
+  Per-year Oct 31:
+date
+2015-10-31     700194
+2016-10-31     695754
+2017-10-31    1038528
+2018-10-31     648932
+2019-10-31     516428
+2020-10-31     396266
+2021-10-31     589953
+2022-10-31     558327
+2023-10-31     439669
+2024-10-31     332697
+2025-10-31     269293
+
+DEATH OF QUEEN ELIZABETH II
+  Total span where article existed: 2022-09-09 to 2026-05-05
+  Peak: 125 views on 2022-09-11
+  Top 5 days:
+date
+2022-09-11    125.0
+2022-09-10     97.0
+2022-09-12     68.0
+2022-09-14     47.0
+2022-09-13     44.0
+  Halved by: 2022-09-13 (2 days after peak)
+  Mean views 30-60 days after peak: 4
+  Mean views 300-400 days after peak: 0
+  Decay ratio (peak / 1yr-out): 395x
+
+CLIMATE CHANGE
+  Yearly mean daily views:
+year
+2015    3863.0
+2016    3321.0
+2017    3673.0
+2018    3755.0
+2019    4316.0
+2020    2144.0
+2021    5552.0
+2022    5115.0
+2023    4752.0
+2024    3148.0
+2025    2528.0
+2026    2085.0
+  Log-linear annual growth: -2.0% per year
+
+=== 6. CORRELATIONS (full overlap) ===
+Overlap rows: 389
+                halloween  climate_change  death_qe2
+halloween           1.000          -0.008      0.039
+climate_change     -0.008           1.000      0.002
+death_qe2           0.039           0.002      1.000
+
+Saved chart: /sessions/loving-optimistic-ramanujan/mnt/data analysis/eda_outputs/three_shapes_raw.png
+Saved clean csv: /sessions/loving-optimistic-ramanujan/mnt/data analysis/eda_outputs/pageviews_clean.csv
